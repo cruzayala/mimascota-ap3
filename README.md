@@ -3,6 +3,8 @@
 **Universidad Abierta para Adultos (UAPA)** · Programación de Dispositivos Móviles · Semana III
 **Estudiante:** Máximo Junior Pérez Morel · Matrícula 100073842
 
+▶ **Video AP3:** https://cruzayala.github.io/mimascota-ap3/
+
 MiMascota reúne las vacunas, la medicación y los resultados de laboratorio de las mascotas. La app está hecha con **Ionic 9 + Angular 22** y se empaqueta como APK nativa de Android con **Capacitor 7**. Se probó en el emulador de Android Studio (AVD Pixel 7, Android 15, API 35).
 
 | Mis mascotas | Ficha de Luna | Vacunas |
@@ -14,7 +16,7 @@ MiMascota reúne las vacunas, la medicación y los resultados de laboratorio de 
 - **3 interfaces** con componentes Ionic (`ion-card`, `ion-list`, `ion-item-sliding`, `ion-refresher`, `ion-fab`, `ion-menu`). Detalle en [`entrega/interfaces`](entrega/interfaces).
 - **4 gestos** que funcionan en el emulador: deslizar para eliminar, halar para actualizar, pellizcar para hacer zoom y mantener presionado para el menú contextual. Detalle, errores encontrados y soluciones en [`entrega/gestos`](entrega/gestos).
 - **Menú lateral** con `ion-menu` y `ion-split-pane` para pantallas anchas. Detalle en [`entrega/menu`](entrega/menu).
-- **Video** de la app en el emulador: [`entrega/AP3_Perez_Maximo.mp4`](entrega/AP3_Perez_Maximo.mp4).
+- **Video** de la app en el emulador: **[verlo en el navegador](https://cruzayala.github.io/mimascota-ap3/)** (archivo: [`entrega/AP3_Perez_Maximo.mp4`](entrega/AP3_Perez_Maximo.mp4)).
 - **AT3**: [`entrega/AT3_Perez_Maximo.pdf`](entrega/AT3_Perez_Maximo.pdf).
 
 | Swipe para eliminar | Pull-to-refresh | Pinch / zoom | Long-press |
